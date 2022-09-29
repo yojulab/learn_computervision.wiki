@@ -1,0 +1,2 @@
+- [1D Convolutional Neural Network 이해하기 (CNN in numpy &  keras)](https://gmnam.tistory.com/274)
+- 2D Convolutional
