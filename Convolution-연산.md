@@ -1,2 +1,3 @@
+- refer : 딥러닝특론_05강_강의록_배경없음.pdf - 1
 - [1D Convolutional Neural Network 이해하기 (CNN in numpy &  keras)](https://gmnam.tistory.com/274)
 - 2D Convolutional
