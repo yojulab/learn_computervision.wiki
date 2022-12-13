@@ -17,4 +17,18 @@
 - 표본화(Sampling) : 아날로그를 이진화로 변환
    + [Nyquist-Shannon Sampling Theory](https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem) : 에일리싱 피하기 위한 이론
 - 양자화(quantization)
-- 색 정보 표현 : 흑백 or 그래이스케일(휘도만 포함), RGB(컬러), YCbCr(
+- 색 정보 표현 : 흑백 or 그래이스케일(휘도만 포함), RGB(컬러), YCbCr(영상)
+
+---
+## refer
+- [OpenCV 4로 배우는 컴퓨터 비전과 머신 러닝 컴퓨터 비전 기초부터 딥러닝 활용까지!](http://www.yes24.com/Product/Goods/71829618)
+## 응용
+- [Research at NVIDIA: AI Reconstructs Photos with Realistic Results](https://youtu.be/gg0F5JjKmhA)
+- [Barack Obama and Donald Trump read a special message from this channel's creator (Speech Synthesis)
+](https://youtu.be/vk89hEhst88)
+- [미드저니 AI](https://lifenourish.tistory.com/2002)
+
+![인공지능은 어떻게 이미지를 알아볼까?](https://www.techm.kr/news/photo/201801/img_4642_2.jpg)
+
+![An algorithm to detect the character "3" using sub-blocks](https://yqfile.alicdn.com/f6a0a9a161472004137af6a7e3af90bf8d98fff5.jpeg)
+
