@@ -2,3 +2,4 @@
 - Create image with AI
    + [Midjourney](https://midjourney.com/) : [Desc Youtube](https://youtu.be/cs8IUabAdZg)
    + [playgroundai](https://playgroundai.com/)
+   + [cleanup.pictures](https://cleanup.pictures/)
