@@ -1,0 +1,2 @@
+- * **[youtube - AI 그림, 로라 만드는 법 A to Z 총정리](AI 그림, 로라 만드는 법 A to Z 총정리)**
+- [youtube - AI 영상 제작](https://youtube.com/playlist?list=PLWCd6IunHH2Vb9bUk-Sce7JKdblTI130F)
