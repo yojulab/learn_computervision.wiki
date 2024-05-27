@@ -1,0 +1,1 @@
+- [GPT-4o 이미지 인식 API로 멀티모달 LLM 만들기 - OpenAI GPT-4o Vision API 사용법](https://youtu.be/0WrP3fQdmRE?si=aPGP38qCuR42fAFu)
