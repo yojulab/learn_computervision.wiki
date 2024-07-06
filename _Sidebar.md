@@ -1,4 +1,4 @@
-- refer with images
+- images datas
   + https://www.planet.com/
   + https://www.orbitalinsight.com/
 - [OpenCV API - Image Filtering](https://docs.opencv.org/4.6.0/d4/d86/group__imgproc__filter.html)
