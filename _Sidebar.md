@@ -10,6 +10,7 @@
    + [playgroundai](https://playgroundai.com/)
    + [cleanup.pictures](https://cleanup.pictures/)
 
-### usefuls
+### usefuls OCR
+- [upstage-ocr-api](https://www.upstage.ai/news/upstage-ocr-api)
 - [unstructured](https://pypi.org/project/unstructured/)
 - [EasyOCR](https://github.com/JaidedAI/EasyOCR)
