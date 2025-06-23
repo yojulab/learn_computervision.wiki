@@ -1,0 +1,2 @@
+- [멀티모달 AI의 발전과 주요 모델 소개 (CLIP, BLIP) - 임정환 교수](https://gamma.app/docs/3-AI-CLIP-BLIP-sv1owyogzm47m1u?mode=present#card-0kxj64o2litl5ne)
+- code from : 
